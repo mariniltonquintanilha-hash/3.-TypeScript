@@ -1,0 +1,5 @@
+{
+  "name": "Chronos Attendance System",
+  "description": "A futuristic attendance monitoring system for tracking presence on Wednesdays and Sundays throughout the year, featuring AI-powered reports and PDF export.",
+  "requestFramePermissions": []
+}
